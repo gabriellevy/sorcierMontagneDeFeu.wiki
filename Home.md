@@ -1,5 +1,6 @@
 A faire : 
 
+* limitation des gains d'endurance à la valeur maximum de départ (peut-être déjà fait je ne me rappelle plus, mais à faire en utilisant la surclasse Heros comme intermédiaire des gains de carac)
 * afficher les dés visuellement
 * système de chance en combat
 * potions à prendre n'importe quand (faire des boutons spécifiques)
