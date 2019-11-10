@@ -1,6 +1,5 @@
 A faire : 
 
-* limitation des gains d'endurance à la valeur maximum de départ (peut-être déjà fait je ne me rappelle plus, mais à faire en utilisant la surclasse Heros comme intermédiaire des gains de carac)
 * repas :
 lorsque vous en recevez l'autorisation au cours des pages et vous n'avez
 droit de prendre qu'un seul repas à la fois. Un repas vous rend 4 points
